@@ -4,7 +4,7 @@
 
 - 我解释一下，这个很好看懂，appId现在是09999988
 - amount后面跟金额,memo就是转账的备注
-- userId就是你支付宝的id，这个pc登录 `https://my.alipay.com/portal/i.htm`就可以看到
+- userId就是你支付宝的id，这个pc登录 `https://my.alipay.com/portal/i.htm` 查看页面源代码，搜索userid就可以看到
 
 
 
