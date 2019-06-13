@@ -6,8 +6,6 @@
 - amount后面跟金额,memo就是转账的备注
 - userId就是你支付宝的id，这个pc登录 `https://my.alipay.com/portal/i.htm`就可以看到
 
-人家不用手机访问怎么办？
 
-那就只有用手机生成收款码，传上去了
 
 
